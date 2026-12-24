@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm DavidR77946 🔥
 
-<!--
-**DavidR77946/DavidR77946** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · C++
 
-Here are some ideas to get you started:
+> Hello there — Computer science student | C & Linux | conversational Malay | podcasts 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly side projects, type systems and CSS.
+
+**What do you do?**
+I'm a backend developer. Code is poetry. Based in Hamburg.
+
+**What do you work with?**
+Elixir, C++ & Python, TypeScript, React & Node.js, TypeScript & Next.js, Rust & Linux, Kotlin & Android, TypeScript & Node.js.
+
+**Any fun fact?**
+My side projects have side projects.
+
+**What are you working on right now?**
+Learning PHP and Bash; Exploring automation.
+
+_Feel free to reach out if something here resonates._
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
